@@ -1,0 +1,46 @@
+@media screen and (min-width: 616px) {
+  h1 {
+    font-size: 3rem;
+  }
+}
+@media screen and (min-width: 1000px) {
+  h1 {
+    font-size: 4rem;
+  }
+}
+@media screen and (min-width: 1288px) {
+  h1 {
+    font-size: 4vw;
+  }
+}
+@media screen and (min-width: 616px) {
+  h1 {
+    width: 4rem;
+  }
+}
+@media screen and (min-width: 1000px) {
+  h1 {
+    width: 6rem;
+  }
+}
+@media screen and (min-width: 1288px) {
+  h1 {
+    width: 6vw;
+  }
+}
+
+@media screen and (min-width: 616px) {
+  h2 {
+    font-size: 3rem;
+  }
+}
+@media screen and (min-width: 1000px) {
+  h2 {
+    font-size: 4rem;
+  }
+}
+@media screen and (min-width: 1288px) {
+  h2 {
+    font-size: 4vw;
+  }
+}/*# sourceMappingURL=styles.css.map */

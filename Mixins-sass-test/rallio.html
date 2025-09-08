@@ -1,0 +1,1037 @@
+<html lang="en" class="ax-44">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="manifest" href="/manifest_prod.json">
+    <script type="text/javascript" async="" src="https://widget.intercom.io/widget/l1qfl1gp"></script>
+    <script id="stripe-js" src="https://js.stripe.com/v3/"></script>
+    <link href="https://stage-cdn.rallio.com/v5-css/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://stage-cdn.rallio.com/v3-css/fontawesome-v3.min.css" rel="stylesheet">
+    <link href="https://stage-cdn.rallio.com/v3-css/animate-v3.min.css" rel="stylesheet">
+    <link href="https://stage-cdn.rallio.com/v3-css/rctree-rippleeffect-v3.min.css" rel="stylesheet">
+    <link id="styleSheetLink" rel="stylesheet" href="http://localhost:8085//css/activate-v5/style.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.0.1/dist/leaflet.css">
+    <title id="appTitle">Rallio - Franchisor - Content</title>
+    <link id="logo" rel="shortcut icon" href="https://stage-cdn.rallio.com/img/activate-v3/favicon.svg">
+    <script>(function () {
+            configCDNUrlToBrand = (brandConfig) => {
+                try {
+                    if ((brandConfig?.cdn_url)) {
+                        document.getElementById('styleSheetLink').href = `${brandConfig.cdn_url}/css/${brandConfig?.app_title}/style.min.css`;
+                        // document.getElementById('styleSheetLink').href = `http://localhost:8085/css/${brandConfig?.app_title}/style.min.css`;
+                        document.getElementById('logo').href = `${brandConfig.cdn_url}/img/${brandConfig?.app_title}/favicon.svg`;
+                        document.getElementById('appTitle').innerText = brandConfig.app_title;
+                    } else {
+                        if (new URL(window.location)?.hostname === 'social.renderseo.com') {
+                            document.getElementById('styleSheetLink').href = "https://stage-cdn.rallio.com/css/renderseo/style.min.css";
+                            document.getElementById('appTitle').innerText = 'RenderSEO';
+                            document.getElementById('logo').href = "https://stage-cdn.rallio.com/img/renderseo/favicon.svg";
+                        }
+                        else if (new URL(window.location)?.hostname === 'reputation.avxdigital.com') {
+                            document.getElementById('styleSheetLink').href = "https://stage-cdn.rallio.com/css/avxdigital/style.min.css";
+                            document.getElementById('appTitle').innerText = 'Advantix';
+                            document.getElementById('logo').href = "https://stage-cdn.rallio.com/img/avxdigital/favicon.svg";
+                        } else {
+                            document.getElementById('styleSheetLink').href = "http://localhost:8085//css/activate-v5/style.min.css";
+                            document.getElementById('appTitle').innerText = 'Rallio';
+                            document.getElementById('logo').href = "https://stage-cdn.rallio.com/img/activate-v3/favicon.svg";
+                        }
+                    }
+                }
+                catch (error) {
+                    console.log("configCDNUrlToBrand :", error);
+                }
+            }
+
+            var w = window; var ic = w.Intercom;
+            if (typeof ic === "function") {
+                ic('reattach_activator');
+                ic('update', w.intercomSettings);
+            }
+            else {
+                var d = document; var i = function () { i.c(arguments); };
+                i.q = []; i.c = function (args) { i.q.push(args); }; w.Intercom = i;
+                var l = function () {
+                    var s = d.createElement('script');
+                    s.type = 'text/javascript'; s.async = true;
+                    s.src = 'https://widget.intercom.io/widget/l1qfl1gp';
+                    var x = d.getElementsByTagName('script')[0];
+                    x.parentNode.insertBefore(s, x);
+                };
+                if (w.attachEvent) { w.attachEvent('onload', l); }
+                else { w.addEventListener('load', l, false); }
+            }
+        })();</script>
+    <script
+        type="text/javascript">imageMotionAnimation = () => { try { const t = document.createElement("script"); t.type = "text/javascript", t.src = "https://stage-cdn.rallio.com/js/img-motion-effect.js", document.head.appendChild(t) } catch (t) { console.log("imageMotionAnimation :", t) } }</script>
+    <script>intercomBotSettings = e => { try { Intercom("boot", { app_id: "l1qfl1gp", email: e.rallioUserEmail, user_id: e.rallioUserId, rallioUserEmail: e.rallioUserEmail, rallioUserId: e.rallioUserId, created_at: (new Date).getTime(), browserDateTime: e.browserDateTime, name: e.name, rallioToken: e.token, admin: e.admin, franchisor: e.franchisor, userOwnership: e.userOwnership, userOwnershipId: e.id, topLevelFranchisorId: e.topLevelFranchisorId, browserTimezone: e.browserTimezone, dateRange: JSON.stringify(e.dateRange), fromDate: e.fromDate, toDate: e.toDate, session_duration: 3e5, formTimestamp: e.formTimestamp, toTimestamp: e.toTimestamp, avatar: { type: "avatar", image_url: e.profilePhotoUrl } }) } catch (e) { console.log("intercomBotSettings :", e) } }, shutdownIntercomBot = () => { Intercom("shutdown") }, hideIntercomBot = e => { Intercom("update", { hide_default_launcher: e }) }</script>
+    <link href="/static/css/13.c3c839c0.chunk.css" rel="stylesheet">
+    <script charset="utf-8" src="/static/js/51.93332cdd.chunk.js"></script>
+    <script type="text/javascript" src="https://stage-cdn.rallio.com/js/img-motion-effect.js"></script>
+    <script type="text/javascript" src="https://stage-cdn.rallio.com/js/img-motion-effect.js"></script>
+    <style data-emotion="css"></style>
+    <script charset="utf-8" src="/static/js/59.a1eada03.chunk.js"></script>
+</head>
+
+<body cz-shortcut-listen="true"><noscript><iframe
+            src="https://www.googletagmanager.com/ns.html?id=GTM-KGH2NDS&gtm_auth=EAww1cuiFvY1KX5mPoc1kg&gtm_preview=env-9&gtm_cookies_win=x"
+            height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript><noscript>You need to enable
+        JavaScript to run this app.</noscript>
+    <div id="root" class="resizing-wrap">
+        <div class="Toastify"></div>
+        <div>
+            <div class="ra-page filter-open 
+            usr-scrn ac-franchisor
+             
+            ">
+                <div class="header-wrap ">
+                    <header class="header ">
+                        <div class="brand">
+                            <div class="mobile ham-icon"><label for="check"><input type="checkbox"
+                                        id="check"><span></span><span></span><span></span></label></div>
+                            <div class="logo"><img src="https://stage-cdn.rallio.com/img/activate-v3/logo.svg"
+                                    alt="Logo" loading="lazy"></div>
+                        </div>
+                        <div class="sub-nav-tabs animate__animated animate__fadeIn">
+                            <ul>
+                                <li class="ripple"><span class="sub-nav-item-txt">Creator</span></li>
+                                <li class="ripple active"><span class="sub-nav-item-txt">Posts</span></li>
+                                <li class="ripple"><span class="sub-nav-item-txt">Campaigns</span></li>
+                                <li class="ripple"><span class="sub-nav-item-txt">Media</span></li>
+                                <li class="ripple"><span class="sub-nav-item-txt">Calendar</span></li>
+                                <li class="ripple"><span class="sub-nav-item-txt">Profile Imagery</span></li>
+                            </ul>
+                        </div>
+                        <div class="brand-profile h-assorted">
+                            <div class="brand-hub--active ha-item admin-user  ">
+                                <div class="ds-dropdown" css="[object Object]"><button class="h-btn css-1e2j28g"
+                                        type="button" tabindex="0"><span class="css-19r5em7">Bean Me Up</span></button>
+                                </div>
+                            </div><a class="btn-icon ha-item help-rallio" href="/" target="_blank">
+                                <div class="btc-img"><img
+                                        src="https://stage-cdn.rallio.com/img/activate-v3/help-blue.svg"
+                                        alt="Knowledge Base" loading="lazy"></div>
+                            </a>
+                            <div class="drop-items ha-item profile-items dropdown"><button type="button"
+                                    id="dropitems-profile-items" aria-expanded="false"
+                                    class="btn-icon ripple dropdown-toggle btn btn-primary">
+                                    <div class="btc-img"><img
+                                            src="https://stage-cdn.rallio.com/img/activate-v3/user-avatar-common.png"
+                                            alt="Profile Img Item" class="" loading="lazy"></div>
+                                </button></div>
+                        </div><button class="mobile-filter "></button>
+                    </header>
+                </div>
+                <div class="toast-container position-absolute bottom-0 end-0 revv-npsp-toast"></div>
+                <main class="global userSelect">
+                    <section class="item-g nav-g ">
+                        <nav>
+                            <ul>
+                                <div>
+                                    <div class="react-ripples"
+                                        style="position: relative; display: inline-flex; overflow: hidden;">
+                                        <li class="nav-item animate__animated animate__fadeInLeft">
+                                            <div class="nav-item-asset">
+                                                <div class="nav-item-icon"><img
+                                                        src="https://stage-cdn.rallio.com/img/activate-v3/m1.svg"
+                                                        alt="Analytics" class="m1" loading="lazy"></div><span
+                                                    class="nav-item-txt">Analytics</span>
+                                            </div>
+                                        </li><s
+                                            style="position: absolute; border-radius: 50%; opacity: 0; width: 35px; height: 35px; transform: translate(-50%, -50%); pointer-events: none;"></s>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="react-ripples"
+                                        style="position: relative; display: inline-flex; overflow: hidden;">
+                                        <li class="nav-item animate__animated animate__fadeInLeft active">
+                                            <div class="nav-item-asset">
+                                                <div class="nav-item-icon"><img
+                                                        src="https://stage-cdn.rallio.com/img/activate-v3/m2.svg"
+                                                        alt="Content" class="m2" loading="lazy"></div><span
+                                                    class="nav-item-txt">Content</span>
+                                            </div>
+                                        </li><s
+                                            style="position: absolute; border-radius: 50%; opacity: 0; width: 35px; height: 35px; transform: translate(-50%, -50%); pointer-events: none;"></s>
+                                    </div>
+                                    <ul class="mobilr-nav-menu" style="display: none;">
+                                        <li class="">Creator</li>
+                                        <li class="active">Posts</li>
+                                        <li class="">Campaigns</li>
+                                        <li class="">Media</li>
+                                        <li class="">Calendar</li>
+                                        <li class="">Profile Imagery</li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <div class="react-ripples"
+                                        style="position: relative; display: inline-flex; overflow: hidden;">
+                                        <li class="nav-item animate__animated animate__fadeInLeft">
+                                            <div class="nav-item-asset">
+                                                <div class="nav-item-icon"><img
+                                                        src="https://stage-cdn.rallio.com/img/activate-v3/m3.svg"
+                                                        alt="Community" class="m3" loading="lazy"></div><span
+                                                    class="nav-item-txt">Community</span>
+                                            </div>
+                                        </li><s
+                                            style="position: absolute; border-radius: 50%; opacity: 0; width: 35px; height: 35px; transform: translate(-50%, -50%); pointer-events: none;"></s>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="react-ripples"
+                                        style="position: relative; display: inline-flex; overflow: hidden;">
+                                        <li class="nav-item animate__animated animate__fadeInLeft">
+                                            <div class="nav-item-asset">
+                                                <div class="nav-item-icon"><img
+                                                        src="https://stage-cdn.rallio.com/img/activate-v3/m7.svg"
+                                                        alt="Marketing" class="m7" loading="lazy"></div><span
+                                                    class="nav-item-txt">Marketing</span>
+                                            </div>
+                                        </li><s
+                                            style="position: absolute; border-radius: 50%; opacity: 0; width: 35px; height: 35px; transform: translate(-50%, -50%); pointer-events: none;"></s>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="react-ripples"
+                                        style="position: relative; display: inline-flex; overflow: hidden;">
+                                        <li class="nav-item animate__animated animate__fadeInLeft">
+                                            <div class="nav-item-asset">
+                                                <div class="nav-item-icon"><img
+                                                        src="https://stage-cdn.rallio.com/img/activate-v3/m4.svg"
+                                                        alt="Reputation" class="m4" loading="lazy"></div><span
+                                                    class="nav-item-txt">Reputation</span>
+                                            </div>
+                                        </li><s
+                                            style="position: absolute; border-radius: 50%; opacity: 0; width: 35px; height: 35px; transform: translate(-50%, -50%); pointer-events: none;"></s>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="react-ripples"
+                                        style="position: relative; display: inline-flex; overflow: hidden;">
+                                        <li class="nav-item animate__animated animate__fadeInLeft">
+                                            <div class="nav-item-asset">
+                                                <div class="nav-item-icon"><img
+                                                        src="https://stage-cdn.rallio.com/img/activate-v3/m5.svg"
+                                                        alt="Revv" class="m5" loading="lazy"></div><span
+                                                    class="nav-item-txt">Revv</span>
+                                            </div>
+                                        </li><s
+                                            style="position: absolute; border-radius: 50%; opacity: 0; width: 35px; height: 35px; transform: translate(-50%, -50%); pointer-events: none;"></s>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="react-ripples"
+                                        style="position: relative; display: inline-flex; overflow: hidden;">
+                                        <li class="nav-item animate__animated animate__fadeInLeft">
+                                            <div class="nav-item-asset">
+                                                <div class="nav-item-icon"><img
+                                                        src="https://stage-cdn.rallio.com/img/activate-v3/m6.svg"
+                                                        alt="Employee Advocacy" class="m6" loading="lazy"></div><span
+                                                    class="nav-item-txt">Employee Advocacy</span>
+                                            </div>
+                                        </li><s
+                                            style="position: absolute; border-radius: 50%; opacity: 0; width: 35px; height: 35px; transform: translate(-50%, -50%); pointer-events: none;"></s>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="react-ripples"
+                                        style="position: relative; display: inline-flex; overflow: hidden;">
+                                        <li class="nav-item animate__animated animate__fadeInLeft">
+                                            <div class="nav-item-asset">
+                                                <div class="nav-item-icon"><img
+                                                        src="https://stage-cdn.rallio.com/img/activate-v3/m8.svg"
+                                                        alt="Team Management" class="m8" loading="lazy"></div><span
+                                                    class="nav-item-txt">Team Management</span>
+                                            </div>
+                                        </li><s
+                                            style="position: absolute; border-radius: 50%; opacity: 0; width: 35px; height: 35px; transform: translate(-50%, -50%); pointer-events: none;"></s>
+                                    </div>
+                                </div>
+                            </ul>
+                        </nav>
+                        <aside class="need-help animate__animated animate__fadeInLeft">
+                            <div class="nh-icon"><img src="https://stage-cdn.rallio.com/img/activate-v3/need-help.svg"
+                                    alt="Need Help" loading="lazy"></div>
+                            <div class="nh-txt">
+                                <h4>Need Help?</h4><span>Check out our Knowledge Base!</span>
+                            </div>
+                        </aside>
+                    </section>
+                    <div class="g-centre">
+                        <section id="main-container-sec" class="item-g container-g
+                
+                hub-user
+                
+                ">
+                <div class="content-g" id="scrollTarget"><section class="coupon-expandview-wrp"><div class="all-coupon-link"><div class="back-coupon__btn"><div class="blue-text"><img src="http://localhost:8085/img/activate-v3/all-coupon.svg" alt="All coupon text" loading="lazy"></div>All Coupons</div></div><div class="card-bg cpn-list-view"><div class="coupon-content "><div class="alert-avatar"><img src="https://res.cloudinary.com/ralliohq/q_auto/tbboo8wcpsuegqwmv2jx.jpg" alt="Coupon Thumb" loading="lazy"></div><div class="coupon-details"><h5><a href="http://coupons.rallio.com/coupon/eda6fbbe-6e41-4a45-8b2a-cddb2747387b" target="blank">Test Coupon</a> | <span>ID: 2-337</span></h5><span>http://coupons.rallio.com/coupon/eda6fbbe-6e41-4a45-8b2a-cddb2747387b</span><p>Test</p></div></div></div><div class="coupon-table"><div class="resuseTable"><div class="infinite-scroll-component__outerdiv"><div class="infinite-scroll-component local-ini" style="height: auto; overflow: auto;"><table data-testid="table" class="table table-borderless responsiveTable"><thead data-testid="thead"><tr data-testid="tr"><th data-testid="th">Location</th><th data-testid="th">Spend</th><th data-testid="th">Views</th><th data-testid="th">Claimed</th><th data-testid="th">Redeemed</th><th data-testid="th">Revenue</th><th data-testid="th">ROI</th></tr></thead><tbody data-testid="tbody"><tr data-testid="tr"><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Location</div><div class="loc-total-holder m-0"><div class="total-circle">TT</div><span class="blue-text">TestLocations Test</span></div></td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Spend</div>$0.00</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Views</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Claimed</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Redeemed</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Revenue</div>$0.00</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">ROI</div>N/A</td></tr><tr data-testid="tr"><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Location</div><div class="loc-total-holder m-0"><div class="total-circle">TT</div><span class="blue-text">TestLocations Test</span></div></td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Spend</div>$0.00</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Views</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Claimed</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Redeemed</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Revenue</div>$0.00</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">ROI</div>N/A</td></tr><tr data-testid="tr"><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Location</div><div class="loc-total-holder m-0"><div class="total-circle">T</div><span class="blue-text">Test</span></div></td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Spend</div>$0.00</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Views</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Claimed</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Redeemed</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Revenue</div>$0.00</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">ROI</div>N/A</td></tr><tr data-testid="tr"><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Location</div><div class="loc-total-holder m-0"><div class="total-circle">BM</div><span class="blue-text">Bean Me Up test</span></div></td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Spend</div>$0.00</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Views</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Claimed</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Redeemed</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Revenue</div>$0.00</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">ROI</div>N/A</td></tr><tr data-testid="tr"><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Location</div><div class="loc-total-holder m-0"><div class="total-circle">Tl</div><span class="blue-text">Test loaction3456</span></div></td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Spend</div>$0.00</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Views</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Claimed</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Redeemed</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Revenue</div>$0.00</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">ROI</div>N/A</td></tr><tr data-testid="tr"><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Location</div><div class="loc-total-holder m-0"><div class="total-circle">TL</div><span class="blue-text">TestfuTest Loc</span></div></td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Spend</div>$0.00</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Views</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Claimed</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Redeemed</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Revenue</div>$0.00</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">ROI</div>N/A</td></tr><tr data-testid="tr"><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Location</div><div class="loc-total-holder m-0"><div class="total-circle">TT</div><span class="blue-text">TestLocations Test</span></div></td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Spend</div>$0.00</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Views</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Claimed</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Redeemed</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Revenue</div>$0.00</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">ROI</div>N/A</td></tr><tr data-testid="tr"><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Location</div><div class="loc-total-holder m-0"><div class="total-circle">TL</div><span class="blue-text">TestdtTest Loc</span></div></td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Spend</div>$0.00</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Views</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Claimed</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Redeemed</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Revenue</div>$0.00</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">ROI</div>N/A</td></tr><tr data-testid="tr"><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Location</div><div class="loc-total-holder m-0"><div class="total-circle">TT</div><span class="blue-text">TestLocations Test</span></div></td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Spend</div>$0.00</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Views</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Claimed</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Redeemed</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Revenue</div>$0.00</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">ROI</div>N/A</td></tr><tr data-testid="tr"><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Location</div><div class="loc-total-holder m-0"><div class="total-circle">Tl</div><span class="blue-text">Test location9</span></div></td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Spend</div>$0.00</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Views</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Claimed</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Redeemed</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Revenue</div>$0.00</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">ROI</div>N/A</td></tr><tr data-testid="tr"><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Location</div><div class="loc-total-holder m-0"><div class="total-circle">TT</div><span class="blue-text">TestLocations Test</span></div></td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Spend</div>$0.00</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Views</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Claimed</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Redeemed</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Revenue</div>$0.00</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">ROI</div>N/A</td></tr><tr data-testid="tr"><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Location</div><div class="loc-total-holder m-0"><div class="total-circle">AS</div><span class="blue-text">Account Switcher Locations</span></div></td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Spend</div>$0.00</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Views</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Claimed</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Redeemed</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Revenue</div>$0.00</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">ROI</div>N/A</td></tr><tr data-testid="tr"><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Location</div><div class="loc-total-holder m-0"><div class="total-circle">TT</div><span class="blue-text">TestLocations Test</span></div></td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Spend</div>$0.00</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Views</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Claimed</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Redeemed</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Revenue</div>$0.00</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">ROI</div>N/A</td></tr><tr data-testid="tr"><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Location</div><div class="loc-total-holder m-0"><div class="total-circle">TT</div><span class="blue-text">TestLocations Test</span></div></td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Spend</div>$0.00</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Views</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Claimed</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Redeemed</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Revenue</div>$0.00</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">ROI</div>N/A</td></tr><tr data-testid="tr"><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Location</div><div class="loc-total-holder m-0"><div class="total-circle">TT</div><span class="blue-text">TestLocations Test</span></div></td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Spend</div>$0.00</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Views</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Claimed</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Redeemed</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Revenue</div>$0.00</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">ROI</div>N/A</td></tr><tr data-testid="tr"><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Location</div><div class="loc-total-holder m-0"><div class="total-circle">TL</div><span class="blue-text">TestvLTest Loc</span></div></td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Spend</div>$0.00</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Views</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Claimed</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Redeemed</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Revenue</div>$0.00</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">ROI</div>N/A</td></tr><tr data-testid="tr"><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Location</div><div class="loc-total-holder m-0"><div class="total-circle">TL</div><span class="blue-text">TestNeTest Loc</span></div></td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Spend</div>$0.00</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Views</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Claimed</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Redeemed</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Revenue</div>$0.00</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">ROI</div>N/A</td></tr><tr data-testid="tr"><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Location</div><div class="loc-total-holder m-0"><div class="total-circle">T</div><span class="blue-text">Test</span></div></td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Spend</div>$0.00</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Views</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Claimed</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Redeemed</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Revenue</div>$0.00</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">ROI</div>N/A</td></tr><tr data-testid="tr"><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Location</div><div class="loc-total-holder m-0"><div class="total-circle">Tl</div><span class="blue-text">Test location 8757</span></div></td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Spend</div>$0.00</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Views</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Claimed</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Redeemed</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Revenue</div>$0.00</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">ROI</div>N/A</td></tr><tr data-testid="tr"><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Location</div><div class="loc-total-holder m-0"><div class="total-circle">TT</div><span class="blue-text">TestLocations Test</span></div></td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Spend</div>$0.00</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Views</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Claimed</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Redeemed</div>0</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">Revenue</div>$0.00</td><td data-testid="td" class=" pivoted"><div data-testid="td-before" class="tdBefore">ROI</div>N/A</td></tr></tbody></table></div></div></div></div></section></div>
+
+                        </section>
+                    </div>
+                    <section class="item-g filter post--filter post-filter__main">
+                        <div class="filter-item clear-filter">
+                            <div class="react-ripples ac-primary-box"
+                                style="position: relative; display: inline-flex; overflow: hidden;"><button
+                                    class="ac-btn ac-primary-light ac-outline ac-block"><span>Clear
+                                        Filter</span></button><s
+                                    style="position: absolute; border-radius: 50%; opacity: 0; width: 35px; height: 35px; transform: translate(-50%, -50%); pointer-events: none;"></s>
+                            </div>
+                        </div>
+                        <div class="filter-item  ">
+                            <div class="form-group"><label class="active"><input type="radio" class="option-input radio"
+                                        name="type-" value="all" checked=""><span class="labelText">Show all
+                                        posts</span></label><label class=""><input type="radio"
+                                        class="option-input radio" name="type-" value="specific_posts"><span
+                                        class="labelText">Specific date range</span></label></div>
+                        </div>
+                        <div class="filter-item">
+                            <h3>Tags</h3>
+                            <div class="search-tk post-search post-list__search">
+                                <div class="react-tags">
+                                    <div class="react-tags__selected" aria-relevant="additions removals"
+                                        aria-live="polite"></div>
+                                    <div class="react-tags__search">
+                                        <div class="react-tags__search-wrapper"><input placeholder="Search tags"
+                                                class="react-tags__search-input" role="combobox"
+                                                aria-autocomplete="list" aria-label="Search tags" aria-owns="ReactTags"
+                                                aria-expanded="false" value="" style="width: 159px;">
+                                            <div
+                                                style="position: absolute; width: 0px; height: 0px; visibility: hidden; overflow: scroll; white-space: pre; font-size: 31.9987px; font-family: Mulish; font-weight: 600; font-style: normal; letter-spacing: normal; text-transform: none;">
+                                                Search tags</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="filter-item filter-item-tag__item status-list tagnew-margin">
+                            <div class="imtc ef-edit">
+                                <h3>Favorite Tags</h3>
+                                <div class="edit-icon-post"><img
+                                        src="https://stage-cdn.rallio.com/img/activate-v3/create_post-edit.svg"
+                                        alt="Edit" loading="lazy"></div><span class="cf-values">Edit</span>
+                            </div>
+                            <div class="fts"><span class="fav-tags">accessories</span><span
+                                    class="fav-tags">accipiter</span><span class="fav-tags">alligator</span><span
+                                    class="fav-tags">alloy wheel</span><span class="fav-tags">alphabet</span><span
+                                    class="fav-tags">animal</span><span class="fav-tags">bean</span><span
+                                    class="fav-tags">beverage</span><span class="fav-tags">chicago</span><span
+                                    class="fav-tags">coffee</span><span class="fav-tags">coffee cup</span><span
+                                    class="fav-tags">coffee table</span><span class="fav-tags">coffee to go</span><span
+                                    class="fav-tags">cup</span><span class="fav-tags">espresso</span><span
+                                    class="fav-tags">pumbaone</span><span class="fav-tags">rose</span><span
+                                    class="fav-tags">water</span><span class="fav-tags">zoo</span></div>
+                        </div>
+                        <div class="filter-item">
+                            <h3>Platform</h3>
+                            <div class="fltr-imc selectsocial"><button type="button"
+                                    class="roundedbtn btn btn-link active"><img
+                                        src="https://stage-cdn.rallio.com/img/activate-v3/filter/all-platform.svg"
+                                        alt="Platform" loading="lazy"></button><button type="button"
+                                    class="roundedbtn btn btn-link"><img
+                                        src="https://stage-cdn.rallio.com/img/activate-v3/filter/fb-platform.svg"
+                                        alt="Platform" loading="lazy"></button><button type="button"
+                                    class="roundedbtn btn btn-link"><img
+                                        src="https://stage-cdn.rallio.com/img/activate-v3/filter/instagram-platform.svg"
+                                        alt="Platform" loading="lazy"></button><button type="button"
+                                    class="roundedbtn btn btn-link"><img
+                                        src="https://stage-cdn.rallio.com/img/activate-v3/filter/twitter-platform.svg"
+                                        alt="Platform" loading="lazy"></button><button type="button"
+                                    class="roundedbtn btn btn-link"><img
+                                        src="https://stage-cdn.rallio.com/img/activate-v3/filter/linkedin-platform.svg"
+                                        alt="Platform" loading="lazy"></button></div>
+                        </div>
+                        <div class="filter-item">
+                            <h3>Status</h3>
+                            <div class="form-group"><label class=""><input type="radio" class="option-input radio"
+                                        name="status-Status" value="all" checked=""><span
+                                        class="labelText">All</span></label><label class="active"><input type="radio"
+                                        class="option-input radio" name="status-Status" value="approved"><span
+                                        class="labelText">Ready</span></label><label class=""><input type="radio"
+                                        class="option-input radio" name="status-Status" value="aa_my_content"><span
+                                        class="labelText">Awaiting Approval (My Content)</span></label><label
+                                    class=""><input type="radio" class="option-input radio" name="status-Status"
+                                        value="aa_location_content"><span class="labelText">Awaiting Approval (Location
+                                        Content)</span></label><label class=""><input type="radio"
+                                        class="option-input radio" name="status-Status" value="ai_generated"><span
+                                        class="labelText">Awaiting Approval (AI Generated)</span></label><label
+                                    class=""><input type="radio" class="option-input radio" name="status-Status"
+                                        value="draft"><span class="labelText">Draft</span></label></div>
+                        </div>
+                        <div class="filter-item">
+                            <h3>Usage</h3>
+                            <div class="form-group"><label class="active"><input type="radio" class="option-input radio"
+                                        name="usage-Usage" value="all" checked=""><span class="labelText">All
+                                        (9,376)</span></label><label class=""><input type="radio"
+                                        class="option-input radio" name="usage-Usage" value="1"><span
+                                        class="labelText">Used (1,078)</span></label><label class=""><input type="radio"
+                                        class="option-input radio" name="usage-Usage" value="0"><span
+                                        class="labelText">Unused (8,298)</span></label></div>
+                        </div>
+                        <div class="filter-item">
+                            <h3>Post Type</h3>
+                            <div class="form-group"><label class="checkbox-item"><span class="checkbox-hover"><input
+                                            type="checkbox" class="option-input checkbox" name="media_type-Post Type"
+                                            value="has_photo"></span><span class="labelText">Image</span></label><label
+                                    class="checkbox-item"><span class="checkbox-hover"><input type="checkbox"
+                                            class="option-input checkbox" name="media_type-Post Type"
+                                            value="has_link"></span><span class="labelText">Link</span></label><label
+                                    class="checkbox-item"><span class="checkbox-hover"><input type="checkbox"
+                                            class="option-input checkbox" name="media_type-Post Type"
+                                            value="has_copy"></span><span class="labelText">Copy</span></label></div>
+                        </div>
+                    </section>
+                </main>
+            </div>
+            <div class="img-effect">
+                <div class="grid">
+                    <div class="grid__item pos-1"
+                        style="opacity: 0.8; transform: translate(6.4057px, 59.7218px) rotate(-2.5623deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/fb-1.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-2"
+                        style="opacity: 0.8; transform: translate(17.509px, 36.1108px) rotate(-3.4164deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/in-1.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-3" style="opacity: 0.8; transform: translate(13.2385px, 43.7497px);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/insta-1.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-4"
+                        style="opacity: 0.8; transform: translate(11.9574px, 40.2775px) rotate(0.854099deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/twtr-2.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-5"
+                        style="opacity: 0.8; transform: translate(10.2492px, 48.6107px) rotate(-4.69754deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/yelp-1.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-6"
+                        style="opacity: 0.8; transform: translate(20.4984px, 59.7218px) rotate(3.84344deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/yelp-12.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-7"
+                        style="opacity: 0.8; transform: translate(9.8221px, 41.6664px) rotate(4.27049deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/insta-2.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-8"
+                        style="opacity: 0.8; transform: translate(16.2279px, 29.1664px) rotate(2.5623deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/google-2.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-9"
+                        style="opacity: 0.8; transform: translate(14.5197px, 28.472px) rotate(-1.7082deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/fb-5.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-10" style="opacity: 0.8; transform: translate(15.8008px, 54.1663px);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/twtr-3.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-11"
+                        style="opacity: 0.8; transform: translate(12.8115px, 32.6386px) rotate(4.69754deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/in-2.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-12"
+                        style="opacity: 0.8; transform: translate(24.3418px, 45.1386px) rotate(1.7082deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/google-1.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-13"
+                        style="opacity: 0.8; transform: translate(14.5197px, 47.2219px) rotate(-4.27049deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/insta-4.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-14"
+                        style="opacity: 0.8; transform: translate(12.3844px, 31.9442px) rotate(-5.97869deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/fb-2.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-15"
+                        style="opacity: 0.8; transform: translate(22.2066px, 42.3608px) rotate(3.4164deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/twtr-4.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-16"
+                        style="opacity: 0.8; transform: translate(6.8328px, 31.9442px) rotate(-0.854099deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/insta-3.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-17"
+                        style="opacity: 0.8; transform: translate(21.3525px, 38.8886px) rotate(-5.97869deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/fb-4.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-18"
+                        style="opacity: 0.8; transform: translate(20.0713px, 53.4718px) rotate(-2.13525deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/yelp-12.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-19"
+                        style="opacity: 0.8; transform: translate(16.6549px, 59.0273px) rotate(4.69754deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/twtr-1.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-20"
+                        style="opacity: 0.8; transform: translate(23.0607px, 31.9442px) rotate(-3.84344deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/yelp-4.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-21"
+                        style="opacity: 0.8; transform: translate(24.7689px, 22.9165px) rotate(-1.28115deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/twtr-5.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-22"
+                        style="opacity: 0.8; transform: translate(22.2066px, 46.5274px) rotate(-3.84344deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/fb-6.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-23"
+                        style="opacity: 0.8; transform: translate(8.541px, 29.1664px) rotate(-6.40574deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/yelp-5.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-24"
+                        style="opacity: 0.8; transform: translate(7.6869px, 54.8607px) rotate(5.97869deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/insta-6.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-25"
+                        style="opacity: 0.8; transform: translate(13.2385px, 29.8609px) rotate(-2.13525deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/in-7.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-26"
+                        style="opacity: 0.8; transform: translate(20.4984px, 61.8051px) rotate(4.27049deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/twtr-6.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-27"
+                        style="opacity: 0.8; transform: translate(7.6869px, 51.3885px) rotate(0.427049deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/google-12.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-28"
+                        style="opacity: 0.8; transform: translate(11.1033px, 50.6941px) rotate(-2.13525deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/fb-13.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-29"
+                        style="opacity: 0.8; transform: translate(16.2279px, 47.9163px) rotate(-5.12459deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/twtr-10.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-30"
+                        style="opacity: 0.8; transform: translate(10.2492px, 33.3331px) rotate(4.69754deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/insta-7.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-31"
+                        style="opacity: 0.8; transform: translate(6.4057px, 37.4997px) rotate(-5.55164deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/twtr-9.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-32"
+                        style="opacity: 0.8; transform: translate(24.3418px, 36.1108px) rotate(-1.28115deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/fb-8.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-33"
+                        style="opacity: 0.8; transform: translate(17.9361px, 61.1107px) rotate(1.28115deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/google-4.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-34"
+                        style="opacity: 0.8; transform: translate(14.5197px, 48.6107px) rotate(2.5623deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/in-3.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-35"
+                        style="opacity: 0.8; transform: translate(11.9574px, 50.6941px) rotate(-3.84344deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/yelp-11.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-36"
+                        style="opacity: 0.8; transform: translate(22.6336px, 24.9998px) rotate(-0.854099deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/fb-16.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-37"
+                        style="opacity: 0.8; transform: translate(20.9254px, 51.3885px) rotate(5.97869deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/google-8.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-38"
+                        style="opacity: 0.8; transform: translate(19.2172px, 55.5551px) rotate(-1.7082deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/google-3.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-39"
+                        style="opacity: 0.8; transform: translate(15.8008px, 20.8332px) rotate(1.7082deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/twtr-12.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-40"
+                        style="opacity: 0.8; transform: translate(11.1033px, 45.1386px) rotate(-3.84344deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/yelp-10.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-41"
+                        style="opacity: 0.8; transform: translate(9.8221px, 38.8886px) rotate(1.28115deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/insta-8.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-42"
+                        style="opacity: 0.8; transform: translate(18.7902px, 25.6943px) rotate(-2.13525deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/fb-11.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-43"
+                        style="opacity: 0.8; transform: translate(6.8328px, 45.1386px) rotate(3.4164deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/google-6.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-44"
+                        style="opacity: 0.8; transform: translate(8.1139px, 47.2219px) rotate(0.854099deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/fb-19.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-45"
+                        style="opacity: 0.8; transform: translate(25.1959px, 52.0829px) rotate(-1.28115deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/yelp-7.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-46"
+                        style="opacity: 0.8; transform: translate(23.0607px, 30.5553px) rotate(-4.69754deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/twtr-11.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-47"
+                        style="opacity: 0.8; transform: translate(8.1139px, 22.9165px) rotate(3.84344deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/google-7.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-48"
+                        style="opacity: 0.8; transform: translate(23.9148px, 28.472px) rotate(0.427049deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/fb-14.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-49"
+                        style="opacity: 0.8; transform: translate(24.7689px, 21.5276px) rotate(-2.5623deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/yelp-3.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-50"
+                        style="opacity: 0.8; transform: translate(14.0926px, 29.1664px) rotate(0.854099deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/fb-3.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-51"
+                        style="opacity: 0.8; transform: translate(24.3418px, 20.8332px) rotate(2.13525deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/google-5.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-52"
+                        style="opacity: 0.8; transform: translate(22.2066px, 61.1107px) rotate(4.27049deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/fb-7.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-53"
+                        style="opacity: 0.8; transform: translate(15.3738px, 24.3054px) rotate(-3.4164deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/insta-5.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-54"
+                        style="opacity: 0.8; transform: translate(16.2279px, 61.1107px) rotate(6.40574deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/yelp-9.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-55"
+                        style="opacity: 0.8; transform: translate(20.0713px, 50.6941px) rotate(-0.854099deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/fb-12.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-56"
+                        style="opacity: 0.8; transform: translate(25.623px, 25.6943px) rotate(1.7082deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/in-4.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-57" style="opacity: 0.8; transform: translate(10.6762px, 30.5553px);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/yelp-2.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-58"
+                        style="opacity: 0.8; transform: translate(24.7689px, 21.5276px) rotate(-1.28115deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/fb-15.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-59"
+                        style="opacity: 0.8; transform: translate(15.8008px, 52.7774px) rotate(5.97869deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/google-9.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-60"
+                        style="opacity: 0.8; transform: translate(10.2492px, 49.3052px) rotate(2.98935deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/twtr-7.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-61"
+                        style="opacity: 0.8; transform: translate(20.4984px, 34.0275px) rotate(2.5623deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/fb-17.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-62"
+                        style="opacity: 0.8; transform: translate(13.6656px, 43.7497px) rotate(-3.4164deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/fb-10.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-63"
+                        style="opacity: 0.8; transform: translate(12.8115px, 46.5274px) rotate(-1.7082deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/yelp-6.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-64"
+                        style="opacity: 0.8; transform: translate(17.9361px, 31.9442px) rotate(3.84344deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/in-6.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-65"
+                        style="opacity: 0.8; transform: translate(6.4057px, 38.1942px) rotate(3.84344deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/twtr-8.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-66"
+                        style="opacity: 0.8; transform: translate(19.6443px, 51.3885px) rotate(1.7082deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/yelp-8.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-67"
+                        style="opacity: 0.8; transform: translate(24.7689px, 29.1664px) rotate(5.55164deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/fb-18.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-68"
+                        style="opacity: 0.8; transform: translate(25.1959px, 57.6385px) rotate(-2.13525deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/google-10.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-69"
+                        style="opacity: 0.8; transform: translate(17.082px, 38.8886px) rotate(4.69754deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/in-5.svg&quot;);">
+                        </div>
+                    </div>
+                    <div class="grid__item pos-70"
+                        style="opacity: 0.8; transform: translate(8.1139px, 47.9163px) rotate(-4.69754deg);">
+                        <div class="grid__item-img"
+                            style="background-image: url(&quot;https://stage-cdn.rallio.com/img/activate-v3/bg-icons/fb-9.svg&quot;);">
+                        </div>
+                    </div>
+                </div><svg class="cursor" width="80" height="80" viewBox="0 0 80 80"
+                    style="opacity: 1; transform: translateX(538px) translateY(610px);">
+                    <circle class="cursor__inner" cx="40" cy="40" r="20"></circle>
+                </svg>
+            </div>
+        </div>
+    </div>
+    <script>!function (e) { function c(c) { for (var d, t, n = c[0], o = c[1], u = c[2], i = 0, s = []; i < n.length; i++)t = n[i], Object.prototype.hasOwnProperty.call(r, t) && r[t] && s.push(r[t][0]), r[t] = 0; for (d in o) Object.prototype.hasOwnProperty.call(o, d) && (e[d] = o[d]); for (l && l(c); s.length;)s.shift()(); return a.push.apply(a, u || []), f() } function f() { for (var e, c = 0; c < a.length; c++) { for (var f = a[c], d = !0, t = 1; t < f.length; t++) { var o = f[t]; 0 !== r[o] && (d = !1) } d && (a.splice(c--, 1), e = n(n.s = f[0])) } return e } var d = {}, t = { 12: 0 }, r = { 12: 0 }, a = []; function n(c) { if (d[c]) return d[c].exports; var f = d[c] = { i: c, l: !1, exports: {} }; return e[c].call(f.exports, f, f.exports, n), f.l = !0, f.exports } n.e = function (e) { var c = []; t[e] ? c.push(t[e]) : 0 !== t[e] && { 14: 1 }[e] && c.push(t[e] = new Promise((function (c, f) { for (var d = "static/css/" + ({}[e] || e) + "." + { 0: "31d6cfe0", 1: "31d6cfe0", 2: "31d6cfe0", 3: "31d6cfe0", 4: "31d6cfe0", 5: "31d6cfe0", 6: "31d6cfe0", 7: "31d6cfe0", 8: "31d6cfe0", 9: "31d6cfe0", 10: "31d6cfe0", 14: "6c0f60ba", 15: "31d6cfe0", 16: "31d6cfe0", 17: "31d6cfe0", 18: "31d6cfe0", 19: "31d6cfe0", 20: "31d6cfe0", 21: "31d6cfe0", 22: "31d6cfe0", 23: "31d6cfe0", 24: "31d6cfe0", 25: "31d6cfe0", 26: "31d6cfe0", 27: "31d6cfe0", 28: "31d6cfe0", 29: "31d6cfe0", 30: "31d6cfe0", 31: "31d6cfe0", 32: "31d6cfe0", 33: "31d6cfe0", 34: "31d6cfe0", 35: "31d6cfe0", 36: "31d6cfe0", 37: "31d6cfe0", 38: "31d6cfe0", 39: "31d6cfe0", 40: "31d6cfe0", 41: "31d6cfe0", 42: "31d6cfe0", 43: "31d6cfe0", 44: "31d6cfe0", 45: "31d6cfe0", 46: "31d6cfe0", 47: "31d6cfe0", 48: "31d6cfe0", 49: "31d6cfe0", 50: "31d6cfe0", 51: "31d6cfe0", 52: "31d6cfe0", 53: "31d6cfe0", 54: "31d6cfe0", 55: "31d6cfe0", 56: "31d6cfe0", 57: "31d6cfe0", 58: "31d6cfe0", 59: "31d6cfe0", 60: "31d6cfe0", 61: "31d6cfe0", 62: "31d6cfe0", 63: "31d6cfe0", 64: "31d6cfe0", 65: "31d6cfe0", 66: "31d6cfe0", 67: "31d6cfe0", 68: "31d6cfe0", 69: "31d6cfe0", 70: "31d6cfe0", 71: "31d6cfe0", 72: "31d6cfe0", 73: "31d6cfe0", 74: "31d6cfe0", 75: "31d6cfe0", 76: "31d6cfe0", 77: "31d6cfe0", 78: "31d6cfe0", 79: "31d6cfe0", 80: "31d6cfe0" }[e] + ".chunk.css", r = n.p + d, a = document.getElementsByTagName("link"), o = 0; o < a.length; o++) { var u = (l = a[o]).getAttribute("data-href") || l.getAttribute("href"); if ("stylesheet" === l.rel && (u === d || u === r)) return c() } var i = document.getElementsByTagName("style"); for (o = 0; o < i.length; o++) { var l; if ((u = (l = i[o]).getAttribute("data-href")) === d || u === r) return c() } var s = document.createElement("link"); s.rel = "stylesheet", s.type = "text/css", s.onload = c, s.onerror = function (c) { var d = c && c.target && c.target.src || r, a = new Error("Loading CSS chunk " + e + " failed.\n(" + d + ")"); a.code = "CSS_CHUNK_LOAD_FAILED", a.request = d, delete t[e], s.parentNode.removeChild(s), f(a) }, s.href = r, document.getElementsByTagName("head")[0].appendChild(s) })).then((function () { t[e] = 0 }))); var f = r[e]; if (0 !== f) if (f) c.push(f[2]); else { var d = new Promise((function (c, d) { f = r[e] = [c, d] })); c.push(f[2] = d); var a, o = document.createElement("script"); o.charset = "utf-8", o.timeout = 120, n.nc && o.setAttribute("nonce", n.nc), o.src = function (e) { return n.p + "static/js/" + ({}[e] || e) + "." + { 0: "f47f2532", 1: "557ae01d", 2: "c742bd6d", 3: "c65e54e4", 4: "84b685e8", 5: "2afefb76", 6: "3043bf8c", 7: "9fca211c", 8: "be41780d", 9: "61c42c5c", 10: "0c699dae", 14: "b820e611", 15: "682496d2", 16: "94f0f698", 17: "591a7bbe", 18: "6ea6413c", 19: "05be9846", 20: "f14d8816", 21: "2d1c6483", 22: "7c143617", 23: "8c3d0bc1", 24: "26da99ad", 25: "dc6d0224", 26: "9591d6ae", 27: "adacf3c8", 28: "c4d1609d", 29: "05e2edf8", 30: "e9297307", 31: "d851a487", 32: "5cac66fa", 33: "14412fad", 34: "966cb6d1", 35: "1dee3435", 36: "383cca64", 37: "bddcb16f", 38: "f04b8338", 39: "1690653b", 40: "fb53225c", 41: "d960ad39", 42: "0279bf40", 43: "dd638868", 44: "284dd1f6", 45: "4667b8ee", 46: "6a118033", 47: "04c60a95", 48: "1b2b1904", 49: "85a3c1b1", 50: "c946dec5", 51: "93332cdd", 52: "59789d2b", 53: "d31fc038", 54: "c6042b26", 55: "47959c64", 56: "caae8f20", 57: "9943ba02", 58: "17d4196d", 59: "a1eada03", 60: "3f8a2f38", 61: "d9c2115d", 62: "8d9155f8", 63: "f0f042bb", 64: "e65f2875", 65: "5b331304", 66: "de07e88e", 67: "f8613f61", 68: "92be840a", 69: "9af923b4", 70: "a58fd32b", 71: "7701a640", 72: "2b414091", 73: "2441ffaa", 74: "c92a80fa", 75: "3f23809b", 76: "faed957d", 77: "7cfd8d94", 78: "1699d338", 79: "a0b79d80", 80: "55ae1245" }[e] + ".chunk.js" }(e); var u = new Error; a = function (c) { o.onerror = o.onload = null, clearTimeout(i); var f = r[e]; if (0 !== f) { if (f) { var d = c && ("load" === c.type ? "missing" : c.type), t = c && c.target && c.target.src; u.message = "Loading chunk " + e + " failed.\n(" + d + ": " + t + ")", u.name = "ChunkLoadError", u.type = d, u.request = t, f[1](u) } r[e] = void 0 } }; var i = setTimeout((function () { a({ type: "timeout", target: o }) }), 12e4); o.onerror = o.onload = a, document.head.appendChild(o) } return Promise.all(c) }, n.m = e, n.c = d, n.d = function (e, c, f) { n.o(e, c) || Object.defineProperty(e, c, { enumerable: !0, get: f }) }, n.r = function (e) { "undefined" != typeof Symbol && Symbol.toStringTag && Object.defineProperty(e, Symbol.toStringTag, { value: "Module" }), Object.defineProperty(e, "__esModule", { value: !0 }) }, n.t = function (e, c) { if (1 & c && (e = n(e)), 8 & c) return e; if (4 & c && "object" == typeof e && e && e.__esModule) return e; var f = Object.create(null); if (n.r(f), Object.defineProperty(f, "default", { enumerable: !0, value: e }), 2 & c && "string" != typeof e) for (var d in e) n.d(f, d, function (c) { return e[c] }.bind(null, d)); return f }, n.n = function (e) { var c = e && e.__esModule ? function () { return e.default } : function () { return e }; return n.d(c, "a", c), c }, n.o = function (e, c) { return Object.prototype.hasOwnProperty.call(e, c) }, n.p = "/", n.oe = function (e) { throw console.error(e), e }; var o = this["webpackJsonprallio-framework-activate-v5"] = this["webpackJsonprallio-framework-activate-v5"] || [], u = o.push.bind(o); o.push = c, o = o.slice(); for (var i = 0; i < o.length; i++)c(o[i]); var l = u; f() }([])</script>
+    <script src="/static/js/13.82dbf088.chunk.js"></script><iframe name="__privateStripeMetricsController2910"
+        frameborder="0" allowtransparency="true" scrolling="no" role="presentation" allow="payment *"
+        src="https://js.stripe.com/v3/m-outer-93afeeb17bc37e711759584dbfc50d47.html#url=https%3A%2F%2Fapp-qa.rall.io%2F&amp;title=&amp;referrer=&amp;muid=bb0cdc54-da00-42d6-a7d5-7551052d8b7ce652f3&amp;sid=NA&amp;version=6&amp;preview=false"
+        aria-hidden="true" tabindex="-1"
+        style="border: none !important; margin: 0px !important; padding: 0px !important; width: 1px !important; min-width: 100% !important; overflow: hidden !important; display: block !important; visibility: hidden !important; position: fixed !important; height: 1px !important; pointer-events: none !important; user-select: none !important;"></iframe>
+    <script src="/static/js/main.f966fc4c.chunk.js"></script><iframe id="intercom-frame"
+        style="position: absolute !important; opacity: 0 !important; width: 1px !important; height: 1px !important; top: 0 !important; left: 0 !important; border: none !important; display: block !important; z-index: -1 !important; pointer-events: none;"
+        aria-hidden="true" tabindex="-1" title="Intercom"></iframe>
+    <div class="intercom-lightweight-app">
+        <div class="intercom-lightweight-app-launcher intercom-launcher" role="button" tabindex="0"
+            aria-label="Open Intercom Messenger" aria-live="polite">
+            <div class="intercom-lightweight-app-launcher-icon intercom-lightweight-app-launcher-icon-open"><svg
+                    xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 32">
+                    <path
+                        d="M28 32s-4.714-1.855-8.527-3.34H3.437C1.54 28.66 0 27.026 0 25.013V3.644C0 1.633 1.54 0 3.437 0h21.125c1.898 0 3.437 1.632 3.437 3.645v18.404H28V32zm-4.139-11.982a.88.88 0 00-1.292-.105c-.03.026-3.015 2.681-8.57 2.681-5.486 0-8.517-2.636-8.571-2.684a.88.88 0 00-1.29.107 1.01 1.01 0 00-.219.708.992.992 0 00.318.664c.142.128 3.537 3.15 9.762 3.15 6.226 0 9.621-3.022 9.763-3.15a.992.992 0 00.317-.664 1.01 1.01 0 00-.218-.707z">
+                    </path>
+                </svg></div>
+            <div class="intercom-lightweight-app-launcher-icon intercom-lightweight-app-launcher-icon-minimize"><svg
+                    width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path fill-rule="evenodd" clip-rule="evenodd"
+                        d="M18.601 8.39897C18.269 8.06702 17.7309 8.06702 17.3989 8.39897L12 13.7979L6.60099 8.39897C6.26904 8.06702 5.73086 8.06702 5.39891 8.39897C5.06696 8.73091 5.06696 9.2691 5.39891 9.60105L11.3989 15.601C11.7309 15.933 12.269 15.933 12.601 15.601L18.601 9.60105C18.9329 9.2691 18.9329 8.73091 18.601 8.39897Z"
+                        fill="white"></path>
+                </svg>
+            </div>
+        </div>
+        <style id="intercom-lightweight-app-style" type="text/css">
+            @keyframes intercom-lightweight-app-launcher {
+                from {
+                    opacity: 0;
+                    transform: scale(0.5);
+                }
+
+                to {
+                    opacity: 1;
+                    transform: scale(1);
+                }
+            }
+
+            @keyframes intercom-lightweight-app-gradient {
+                from {
+                    opacity: 0;
+                }
+
+                to {
+                    opacity: 1;
+                }
+            }
+
+            @keyframes intercom-lightweight-app-messenger {
+
+                from {
+                    opacity: 0;
+                    transform: translateY(20px);
+                }
+
+                to {
+                    opacity: 1;
+                    transform: translateY(0);
+                }
+
+            }
+
+            .intercom-lightweight-app {
+                position: fixed;
+                z-index: 2147483001;
+                width: 0;
+                height: 0;
+                font-family: intercom-font, "Helvetica Neue", "Apple Color Emoji", Helvetica, Arial, sans-serif;
+            }
+
+            .intercom-lightweight-app-gradient {
+                position: fixed;
+                z-index: 2147483002;
+                width: 500px;
+                height: 500px;
+                bottom: 0;
+                right: 0;
+                pointer-events: none;
+                background: radial-gradient(ellipse at bottom right,
+                        rgba(29, 39, 54, 0.16) 0%,
+                        rgba(29, 39, 54, 0) 72%);
+                animation: intercom-lightweight-app-gradient 200ms ease-out;
+            }
+
+            .intercom-lightweight-app-launcher {
+                position: fixed;
+                z-index: 2147483003;
+                padding: 0 !important;
+                margin: 0 !important;
+                border: none;
+                bottom: 20px;
+                right: 20px;
+                max-width: 60px;
+                width: 60px;
+                max-height: 60px;
+                height: 60px;
+                border-radius: 50%;
+                background: #0071B2;
+                cursor: pointer;
+                box-shadow: 0 1px 6px 0 rgba(0, 0, 0, 0.06), 0 2px 32px 0 rgba(0, 0, 0, 0.16);
+                transition: transform 167ms cubic-bezier(0.33, 0.00, 0.00, 1.00);
+                box-sizing: content-box;
+            }
+
+
+
+
+            .intercom-lightweight-app-launcher:focus {
+                outline: none;
+
+
+            }
+
+            .intercom-lightweight-app-launcher-icon {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 60px;
+                height: 60px;
+                transition: transform 100ms linear, opacity 80ms linear;
+            }
+
+            .intercom-lightweight-app-launcher-icon-open {
+
+                opacity: 1;
+                transform: rotate(0deg) scale(1);
+
+            }
+
+            .intercom-lightweight-app-launcher-icon-open svg {
+                width: 28px;
+                height: 32px;
+            }
+
+            .intercom-lightweight-app-launcher-icon-open svg path {
+                fill: rgb(255, 255, 255);
+            }
+
+            .intercom-lightweight-app-launcher-icon-self-serve {
+
+                opacity: 1;
+                transform: rotate(0deg) scale(1);
+
+            }
+
+            .intercom-lightweight-app-launcher-icon-self-serve svg {
+                height: 56px;
+            }
+
+            .intercom-lightweight-app-launcher-icon-self-serve svg path {
+                fill: rgb(255, 255, 255);
+            }
+
+            .intercom-lightweight-app-launcher-custom-icon-open {
+                max-height: 36px;
+                max-width: 36px;
+
+
+                opacity: 1;
+                transform: rotate(0deg) scale(1);
+
+            }
+
+            .intercom-lightweight-app-launcher-icon-minimize {
+
+                opacity: 0;
+                transform: rotate(-60deg) scale(0);
+
+            }
+
+            .intercom-lightweight-app-launcher-icon-minimize svg path {
+                fill: rgb(255, 255, 255);
+            }
+
+            .intercom-lightweight-app-messenger {
+                position: fixed;
+                z-index: 2147483003;
+                overflow: hidden;
+                background-color: white;
+                animation: intercom-lightweight-app-messenger 250ms cubic-bezier(0, 1.2, 1, 1);
+                transform-origin: bottom right;
+
+                width: 376px;
+                height: calc(100% - 120px);
+                max-height: 704px;
+                min-height: 250px;
+                right: 20px;
+                bottom: 100px;
+                box-shadow: 0 5px 40px rgba(0, 0, 0, 0.16);
+
+                border-radius: 8px;
+            }
+
+            .intercom-lightweight-app-messenger-header {
+                height: 75px;
+                background: linear-gradient(135deg,
+                        rgb(233, 239, 242) 0%,
+                        rgb(169, 192, 204) 100%);
+            }
+
+            .intercom-lightweight-app-messenger-footer {
+                position: absolute;
+                bottom: 0;
+                width: 100%;
+                min-height: 81px;
+                background: #fff;
+                font-size: 14px;
+                line-height: 21px;
+                border-top: 1px solid rgba(0, 0, 0, 0.05);
+                box-shadow: 0px 0px 25px rgba(0, 0, 0, 0.05);
+            }
+
+            @media print {
+                .intercom-lightweight-app {
+                    display: none;
+                }
+            }
+        </style>
+    </div>
+</body>
+
+</html>

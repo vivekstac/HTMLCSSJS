@@ -1,0 +1,146 @@
+{% block content %}
+
+<head>
+  <title>Add Questions</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+
+</head>
+
+<body>
+  <!-- <div class="question"></div>
+  <div class="container" id="quiz">
+    <form id="current-select">
+      <div class="form-group">
+        <label for="usr">Question:</label>
+        <input type="text" class="form-control" id="question">
+      </div>
+      <label for="usr">select the options:</label>
+      <select class="form-select" aria-label="Default select example" id="current-select">
+        <option selected>Select Number of Options </option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option></br>
+      </select>
+      <div class="form-inputs">
+        <div class="form-group">
+          <input type="text" class="form-control" id="option1">
+        </div>
+        <div class="form-group">
+          <input type="text" class="form-control" id="option2">
+        </div>
+        <div id="experienceSection" class="quiz_option"></div>
+      </div>
+
+      <div class="form-group">
+        <label for="pwd">Answer:</label>
+        <input type="text" class="form-control" id="answer">
+      </div>
+    </form>
+  </div>
+
+  <div class="container1">
+    <button type="button" class="btn btn-primary" id="add_quiz">Add Question</button>
+  </div></br>
+  <div class="container2">
+    <button type="button" class="btn btn-success">Submit</button>
+  </div> -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"
+    integrity="sha512-894YE6QWD5I59HgZOGReFYm4dnWc1Qt5NtvYSaNcOP+u1T9qYdvdihz0PPSiiqn/+/3e7Jo4EaG7TubfWGUrMQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+
+
+  <!-- <script>
+    var add_question = 0;
+    var add_select = 0;
+    $(document).ready(function () {
+      console.log("hello0");
+      $('#add_quiz').click(function () {
+        console.log("hello1");
+        var question = $("#quiz").clone(true).appendTo(".question");
+        add_question++;
+        console.log(add_question)
+        console.log("hello2");
+        add_select++;
+        var form_select = $(".form-select").find("select").attr('id', "form-select" + add_select);
+        console.log(form_select)
+        var value = question.attr('id', "container" + add_question);
+        var value1 = question.find("form").attr('id', "current-select" + add_question);
+        var value2 = question.find(".form-select").attr('id', "current-select" + add_question);
+        console.log("hello40");
+        console.log(value);
+        //$(add_question ).insertAfter(".container");
+        //console.log("hello35");
+        //$(".container").append($add_question);
+        //console.log("hello3");
+      });
+    });
+
+
+    // $(document).ready(function () {
+    //   $("form .form-select").on("change", function () {
+    //     var numInputs = $(this).val();
+    //     var actiID = $(this).attr("id");
+    //     console.log(actiID);
+    //     $('.quiz_option').html('');
+    //     for (var i = 0; i < numInputs; i++) {
+    //       var j = i + 1;
+    //       console.log(j);
+    //       var $section = $('<div class="`form-group addon-input`"><label for="" class="col-4 col-form-label"> </label><div class="col-6"><input type="text" name="companyname[]" class="form-control" required></div></div>');
+    //       $('`actiID`>.form-inputs .quiz_option').append($section);
+    //     }
+    //   });
+    // });
+
+
+    $(document).on("change", '.form-select', function (e) {
+      let div_id = this.id;
+      console.log(div_id);
+      for (let i = 0; i < this.value; i++) {
+        console.log("jil")
+        var options = i + 1
+        // var $section =  $('<tr class="choice-tr"><td class="choice-extra"> Option'+options+'</td><td class="choice-extra"> <input type="text" name="newlink[]" value="" required> </td></tr>');
+        var $section = $('<div class="`form-group addon-input`"><label for="" class="col-4 col-form-label"> </label><div class="col-6"><input type="text" name="companyname[]" class="form-control" required></div></div>');
+        console.log("jil23")
+        $("#" + div_id + "> .form-inputs .quiz_option").append($section);
+
+        $("#" + div_id + "> .addon-input").remove();
+      }
+    });
+
+  </script> -->
+
+  <!-- Practice -->
+  <script>
+    const data = [
+      { name: "Karan", age: 34 },
+      { name: "Aayush", age: 24 },
+      { name: "Ameesh", age: 23 },
+      { name: "Joy", age: 33 },
+      { name: "Siddarth", age: 43 },
+      { name: "Nakul", age: 31 },
+      { name: "Anmol", age: 21 },
+    ];
+
+    const filterdata = ['Karan', 'Anmol'];
+
+    const un = (data, filterdata) => {
+      for (let i = 0; i < data.length;) {
+        if (filterdata.includes(data[i].name)) {
+          i++;
+          continue;
+        }
+        data.splice(i, 1)
+      }
+    }
+
+    un(data, filterdata);
+    console.log(data, "");
+  </script>
+  <!-- End Practice -->
+</body>
+
+</html>
+{% endblock content %}

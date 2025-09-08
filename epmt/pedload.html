@@ -1,0 +1,42 @@
+<div id="finis-preloader">
+    <img src="/assets/images/ag-loader.gif" alt="" />
+    <div class="preloader-wrap pt-2">
+        <div class="percentage" id="precent"></div>
+    </div>
+</div>
+<script>
+
+    window.addEventListener('load', (event) => {
+        var loadtime = Date.now() - window.performance.timing.navigationStart;
+        var extraTime = 10;
+
+        $("#finis-preloader").delay(loadtime + extraTime).fadeOut("slow");
+        $("body").addClass("overflow-hidden");
+
+        $("#page-top").addClass("overflow-hidden");
+        var loadDuration = (loadtime + extraTime);
+
+        setTimeout(
+            function () {
+                $("#page-top").removeClass("overflow-hidden");
+            }, loadDuration);
+
+        // Percentage Increment Animation
+        var PercentageID = $("#precent");
+        var values = 100;
+        $(PercentageID).animate(
+            { width: '100%' },
+            {
+                duration: loadDuration,
+                step: function (now, fx) {
+                    if (fx.prop == 'width') {
+                        $(this).html(Math.round(now.toFixed(0) * values) / values + '%');
+                    }
+
+                }
+            }
+        );
+    });
+
+
+</script>

@@ -1,0 +1,15 @@
+In VS code goto View > Command Palette. or use keyboard ctrl + shift + p;
+Type “flutter”, and select the Flutter: New Project.
+Select Application.
+Create or select the parent directory for the new project folder.
+Enter a project name, such as my_app, and press Enter.
+Wait for project creation to complete and the main.dart file to appear.
+
+to run the application use the commond: flutter run -d chrome (or any other browsers cmd: flutter run -d web-server):
+
+run this for enable all browser(using localhost in all applications): flutter config --enable-web
+
+command to generate a release build: flutter build web.	
+
+Add web support to an existing app: flutter create --platforms web.
+

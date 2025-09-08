@@ -1,0 +1,33 @@
+@use "sass:map";
+
+$breakpoints: (md: 616px, lg: 1000px, xl: 1288px);
+@mixin at-each($map...) {
+    @each $bp, $arg in $map {
+        @if $arg {
+            @if map.has-key($breakpoints, $bp) {
+                $bp: map.get($breakpoints, $bp);
+            }
+            @media screen and (min-width: $bp) {
+                @content($arg);
+            }
+        } @else {
+            @content($bp);
+        }
+    }
+}
+
+h1 {
+    @include at-each(md 3rem, lg 4rem, xl 4vw) using ($size) {        
+      font-size: $size;
+    }
+
+    @include at-each(md 4rem, lg 6rem, xl 6vw) using ($width) {        
+        width: $width;
+      }
+}
+
+h2 {
+    @include at-each(md 3rem, lg 4rem, xl 4vw) using ($size) {
+      font-size: $size;
+    }
+}

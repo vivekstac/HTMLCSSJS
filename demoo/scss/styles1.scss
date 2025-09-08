@@ -1,0 +1,41 @@
+@import "smart-size";
+
+
+
+  div {
+    @include calculate-sizing((font-size: 40), true)
+  }
+
+
+    div.gta {
+      @include calculate-sizing((font-size: 2), false)
+    }
+
+    div#mgs {
+      @include calculate-sizing((block-size: auto))
+    }
+
+ 
+
+
+// div#mgs1 {
+//   @include media(vwvalue) { @include calculate-sizing((font-size: 2), false) }
+// }
+
+
+// body {
+//   @include smart-sizing-sense((font-size: 10), true);
+// }
+
+// div {
+//   @include smart-sizing-sense((font-size: 10), false);
+
+// }
+
+body {
+  @include media((font-size: 20), $pxvalue) 
+}
+
+// body {
+//   @include media((font-size: 40), $vwvalue) 
+// }

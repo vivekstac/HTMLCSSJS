@@ -1,0 +1,18 @@
+body {
+  margin: 0;
+  padding: 0;
+  height: 340vh; /* Ensure enough scrollable height */
+}
+
+.section {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+}
+
+html .section.active {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+}

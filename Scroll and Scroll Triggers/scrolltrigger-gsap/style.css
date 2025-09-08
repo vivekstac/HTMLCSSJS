@@ -1,0 +1,57 @@
+body {
+  height: 100vh;
+}
+
+.section--large {
+   width: 100vw;
+   background-color: midnightblue;
+   color: white;
+}
+
+@media (min-width: 1024px) {
+  .section--large {
+      background-color: pink;
+  }
+  body {
+      overflow: hidden;
+      overscroll-behavior-y: none;
+  }
+}
+
+.section--small {
+   width: 46rem;
+}
+
+.section--dark {
+   color: white;
+   background-color: black;
+}
+
+#scrollbar {
+  height: 100vh;
+  background: #eee;
+}
+
+.scrollbar-track-x {
+  height: 1px !important;
+  bottom: 10px !important;
+  margin: 0 auto !important;
+  left: 0 !important;
+  right: 0 !important;
+  background: rgba(0, 0, 0, 0.06) !important;
+}
+
+.scrollbar-thumb {
+
+  border-radius:0 !important;
+  top: -1px;
+  background: rgba(0, 0, 0, 0.1);
+}
+
+.enable {
+  background:greenyellow;
+}
+
+.active {
+  border:10px solid red;
+}
